@@ -1,0 +1,37 @@
+# Sensitive files - DO NOT COMMIT
+cookies.txt
+updated_tokens.json
+.env
+
+# Database files
+pgdata/
+*.log
+*.pid
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# Data files
+*.csv
+*.json
+!*.json.example
+!package.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+

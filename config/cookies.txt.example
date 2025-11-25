@@ -1,0 +1,18 @@
+# Cookie file for inaproc authentication
+# Copy this file to cookies.txt and paste your full cookie string below
+# DO NOT add quotes, just paste the raw cookie string
+
+# To get your cookies:
+# 1. Open https://kendali.inaproc.id in your browser
+# 2. Log in to your account
+# 3. Open Developer Tools (F12) -> Network tab
+# 4. Click any request and look at Request Headers
+# 5. Copy the entire Cookie header value
+# 6. Paste it below (one long line)
+
+# Example format (yours will be much longer):
+# _ga=GA1.1.1548974453.1747722192; gtp.accessToken=eyJhbGc...; __Secure.ss-tkn-internal=eyJhbGc...
+
+# Paste your cookie string here (replace this line):
+your_full_cookie_string_goes_here_no_quotes_needed
+
